@@ -9,7 +9,7 @@ description = "Plotweaver speech-to-text and text-to-speech for Pipecat, for Yor
 readme = "README.md"
 license = "Apache-2.0"
 requires-python = ">=3.11"
-authors = [{ name = "Shola Jegede" }]
+authors = [{ name = "PlotWeaver" }]
 keywords = ["pipecat", "voice", "agents", "speech", "tts", "stt", "african-languages", "yoruba", "hausa", "igbo", "pidgin", "plotweaver"]
 classifiers = [
     "Intended Audience :: Developers",
